@@ -1,2 +1,5 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Keep the checked source snapshot identical across platforms.
+Dataset.csv text eol=lf
