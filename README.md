@@ -1,12 +1,14 @@
 # BankScope · Bank marketing analysis
 
+[**Live Demo**](https://raghu-3113.github.io/bank-marketing-analysis/) · [Executed notebook](bank_marketing_eda.ipynb) · [Interview guide](INTERVIEW.md)
+
 How much of the gap in term deposit subscription rates between cellular and telephone campaigns is associated with the months when customers were contacted?
 
 BankScope explores this question using public Portuguese bank marketing data. A reproducible Python notebook and an interactive dashboard share the same cleaning rules and statistical calculations. The dashboard runs locally with no accounts, API keys or external data services.
 
 ![BankScope campaign overview showing monthly volume, conversion, channel mix, occupations and contact frequency](assets/overview.png)
 
-[Channel comparison](assets/channels.png) · [Segment explorer](assets/segments.png) · [Data quality](assets/quality.png) · [Dark theme](assets/dark.png) · [Mobile](assets/mobile.png) · [Executed notebook](bank_marketing_eda.ipynb) · [Interview guide](INTERVIEW.md)
+[Channel comparison](assets/channels.png) · [Segment explorer](assets/segments.png) · [Data quality](assets/quality.png) · [Dark theme](assets/dark.png) · [Mobile](assets/mobile.png)
 
 ## What the data shows
 
@@ -25,7 +27,7 @@ Two other findings illustrate why a campaign team needs both counts and rates.
 - **Volume and conversion lead to different rankings.** May had the most subscriptions, 886 out of 13,767 records. March had the highest conversion rate, 276 out of 546 records.
 - **Contact count needs context.** Records with one contact had a 13.0% subscription rate. Records with five or more had 6.1%. Unsuccessful early attempts may prompt repeat calls, so the data cannot tell us what would happen if a team stopped calling earlier.
 
-## Run the dashboard
+## Run the dashboard locally
 
 With Git and Python installed, run the following commands.
 
@@ -105,7 +107,7 @@ Tests rebuild the report, verify denominators, check all 60 filter combinations 
 
 ## Deployment
 
-Serve only the contents of `docs/` on a static HTTPS host. Keep the relative paths and serve JavaScript and JSON with their normal MIME types. For GitHub Pages, select **Settings → Pages → Deploy from a branch → main → /docs**. Verify the overview, `#segments`, `#channels` and `#quality` after publication. The Python development server is for local use.
+Serve only the contents of `docs/` on a static HTTPS host. Keep the relative paths and serve JavaScript and JSON with their normal MIME types. GitHub Pages serves this project from the `docs/` folder on `main`. To publish a fork, select **Settings → Pages → Deploy from a branch → main → /docs**. Verify the overview, `#segments`, `#channels` and `#quality` after publication. The Python development server is for local use.
 
 ## Limits and next steps
 
